@@ -18,7 +18,7 @@ Buka instance → Add content. Untuk tiap mod, buka tab **Versions** lalu pilih 
 | Mod | Versi |
 |---|---|
 | Fabric API | `0.168.0+26.3` |
-| Hardcore winter | `1.5+26.3-fabric` (cadangan bila crash: `1.4.3+26.3-fabric`) |
+| Hardcore winter | `1.5+26.3-fabric` target (CANDIDATE; confirm exact file metadata and requirements first; fallback: `1.4.3+26.3-fabric`) |
 | Essential Mod | `1.5.2` (Fabric 26.3) |
 
 Jangan tekan **Update all**. Jangan menambah mod lain.
@@ -44,7 +44,7 @@ Klik Play sampai title screen muncul, lalu cek menu Essential tampil. Kalau cras
 Di menu Social milik Essential, tambahkan username pemain lain dan terima undangannya.
 
 ## 6. Host: dunia UJI
-1. Singleplayer → Create New World: nama `TEST-01`, Survival, difficulty Normal, world type Default.
+1. Singleplayer → Create New World: nama `ANT-PROTO-01`, Survival, difficulty Normal, world type Default.
 2. Mod harus sudah terpasang **sebelum** dunia dibuat, karena Hardcore Winter mengubah pembuatan overworld.
 3. Masuk dunia, lalu pakai tombol Host/Invite dari Essential dan undang teman.
 4. Teman menerima undangan dari notifikasi atau menu Social.
@@ -54,6 +54,6 @@ PC host harus tetap menyala dan game terbuka; dunia tersimpan di PC host.
 ## Backup dan rollback
 Keluar dari dunia, lalu:
 
-    powershell -ExecutionPolicy Bypass -File .\backup-world.ps1 -WorldFolder "C:\alamat\instance\saves\TEST-01"
+    powershell -ExecutionPolicy Bypass -File .\backup-world.ps1 -WorldFolder "C:\alamat\instance\saves\ANT-PROTO-01"
 
 Restore: ganti nama folder dunia yang rusak (jangan dihapus), lalu ekstrak zip backup ke `saves`.

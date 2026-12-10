@@ -15,7 +15,7 @@ Extends `testing/MULTIPLAYER_TEST_PLAN.md` with the Stack A layers.
 | Layer | Adds | Expected check |
 |---|---|---|
 | L0 | Fabric Loader + Fabric API 0.168.0+26.3 + Essential 1.5.2 | Host and guest launch; create a vanilla world; guest joins through Essential. |
-| L1 | + Hardcore Winter **1.5+26.3-fabric** (fallback 1.4.3) | New world in `ANT-PROTO-01`; cold HUD appears for both; blizzard fog and snow render for both. |
+| L1 | + Hardcore Winter target **1.5+26.3-fabric** (CANDIDATE; confirm the exact file metadata and requirements first; fallback 1.4.3) | New world in `ANT-PROTO-01`; cold HUD appears for both; blizzard fog and snow render for both. This is a test plan, not compatibility evidence. |
 | L2 | + Lithium (0.26.6) + FerriteCore + Sodium (0.9.4) | Same checks; compare FPS/MSPT with L1. |
 | L3 (optional) | + ImmediatelyFast, Sodium Extra | Only if L2 is stable; watch for fog/sky rendering changes. |
 
@@ -23,7 +23,7 @@ Excluded from every layer: other weather, temperature or worldgen mods, shaders,
 
 ## First-launch tasks (L1)
 - [ ] Record the Hardcore Winter config: copy every key and default into `research/HARDCORE_WINTER_CONFIG.md`.
-- [ ] Record the exact Hardcore Winter file name, Fabric API version and Fabric Loader version that worked.
+- [ ] Record the exact Hardcore Winter file name/version ID, Fabric API version and Fabric Loader version used. Confirm the 1.5 file metadata and requirements before selecting it; otherwise use the documented 1.4.3 fallback. Record results only after the run.
 - [ ] Confirm `latest.log` has no `ERROR` lines from Hardcore Winter or Essential.
 
 ## Scenarios (record for both players)

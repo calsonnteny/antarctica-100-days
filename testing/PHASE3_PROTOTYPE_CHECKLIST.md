@@ -1,4 +1,4 @@
-# Checklist prototipe (dunia TEST-01, bukan dunia final)
+# Checklist prototipe (dunia ANT-PROTO-01, bukan dunia final)
 
 Isi PASS / FAIL / catatan. Semua baris saat ini **belum dijalankan**. Melengkapi `MULTIPLAYER_TEST_PLAN.md`.
 

@@ -36,6 +36,8 @@
         "guest"
       ],
       "role": "survival, temperature, weather, worldgen",
+      "status": "CANDIDATE",
+      "verification_note": "The exact 1.5 file metadata and loader/API version floors are not recorded in the audit; not tested in game.",
       "requires": [
         "fabric-api"
       ],

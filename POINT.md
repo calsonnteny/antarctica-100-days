@@ -7,7 +7,7 @@
 
 ## Next, in order
 1. L0 on both PCs (`testing/PROTOTYPE_01.md`): Fabric API + Essential; guest joins. (Needs a human.)
-2. L1: add Hardcore Winter 1.5; if it fails, record the log, then try 1.4.3.
+2. L1: use the manifest's selected Hardcore Winter target `1.5+26.3-fabric` only after confirming its exact file metadata; the committed audit does not record that metadata or its loader/API floors. If it cannot be confirmed or fails, use the documented 1.4.3 fallback.
 3. Run `modpack/scripts/verify-mods.ps1` on both PCs; fill `testing/PHASE3_PROTOTYPE_CHECKLIST.md`.
 4. Copy generated config keys into `research/HARDCORE_WINTER_CONFIG.md`.
 5. L2 performance mods, only after L1 passes.

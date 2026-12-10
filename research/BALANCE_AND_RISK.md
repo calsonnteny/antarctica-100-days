@@ -13,7 +13,7 @@ Date: 2026-12-10. Status: **analysis from published mod descriptions, not from p
 - Config keys documented in 1.4.0 notes: `stormFog`, `skyGrading`, `suppressExperimentalWarning`.
 - **Not found anywhere:** a documented setting for cold speed, cold damage, weather intensity weights, or a difficulty preset. These are UNVERIFIED. No config key outside the three above may be written into the pack until seen in the generated config file.
 
-Note: Prototype 01 pins 1.5; if it falls back to 1.4.3 there is no mammoth.
+Note: Prototype 01 targets Hardcore Winter 1.5 (CANDIDATE; confirm the exact file metadata and requirements first). If it falls back to 1.4.3, there is no mammoth.
 
 ## 2. Risks for a 100-day, two-player run
 
@@ -22,7 +22,7 @@ Note: Prototype 01 pins 1.5; if it falls back to 1.4.3 there is no mammoth.
 | R1 | Food loop collapses early (no crops outdoors, few animals) | Mod description | High | Day 1-5 goal: greenhouse OR fish trap running. Fish Trap recipe is known from the start. Prototype must prove a fed state is reachable within 5 in-game days with no deaths. |
 | R2 | Fuel/light loop depends on fish | Mod description | Medium | Fish Trap feeds both food and Fish Oil; plan two traps. Torches burn out and are lost, so stockpile them. |
 | R3 | Blizzard fog "arm's length" makes travel lethal and causes getting lost | Mod description; `stormFog` key exists | High | House rule: no long trips on Blizzard days; mark routes (lanterns/blocks), use coordinates (F3) and a lodestone compass. If it is punishing, test lowering `stormFog` (key exists; accepted values unknown, read the config). |
-| R4 | Host CPU load (snow accumulation, snow-ticking) on a Ryzen 5 3600 | A Winter Mode datapack author warns that raising `max_snow_accumulation_height` above 1 "might destroy your CPU" (https://modrinth.com/datapack/kinda-winter-mode, about vanilla 26.x gamerule behaviour) | Medium | Leave `max_snow_accumulation_height` at its default; do not raise it. Lithium (>=0.26.1) and FerriteCore in the baseline. Measure host MSPT and FPS in Prototype 01. |
+| R4 | Host CPU load (snow accumulation, snow-ticking) on a Ryzen 5 3600 | A Winter Mode datapack author warns that raising `max_snow_accumulation_height` above 1 "might destroy your CPU" (https://modrinth.com/datapack/kinda-winter-mode, about vanilla 26.x gamerule behaviour) | Medium | Leave `max_snow_accumulation_height` at its default; do not raise it. Lithium and FerriteCore are candidates in `layers_after_baseline`, added only at L2 after L1 passes. Measure host MSPT and FPS in Prototype 01. |
 | R5 | Death spiral: dying far from base in a storm loses gear and the way back | Hypothesis | High | Prototype tests respawn recovery. Decision options in section 4. |
 | R6 | Optional-by-design content not appearing (research station, journals) | No station mod exists | Low | Hand-placed landmark (see compatibility matrix, section 5). |
 | R7 | Mod update mid-run breaks the world | Hardcore Winter 1.4.0 notes: world generation changed; old saves show a "seam" | High | Freeze every version once the final world exists. Never update mods during the 100 days. Backup before any change. |

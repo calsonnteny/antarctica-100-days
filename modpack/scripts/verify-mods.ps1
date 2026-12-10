@@ -24,7 +24,10 @@ foreach ($jar in $jars) {
   $want = $lock.mods | Where-Object { $_.project -eq $p.slug }
   $later = $lock.layers_after_baseline | Where-Object { $_.project -eq $p.slug }
   if (-not $want -and $AllowLayers -and $later) {
+    $expectedVersion = [string]$later.version_to_pin
+    if ($expectedVersion -match '^([^\s]+)(?:\s+\(.*\))?$') { $expectedVersion = $Matches[1] }
     if ($p.slug -eq 'lithium' -and $v.version_number -match '0\.26\.0(?!\d)') { Write-Host "WRONG    lithium 0.26.0 is banned"; $problems++ }
+    elseif ($v.version_number -ne $expectedVersion) { Write-Host "WRONG    $($p.slug): found $($v.version_number), expected $expectedVersion"; $problems++ }
     elseif ($v.game_versions -notcontains $lock.minecraft.version -or $v.loaders -notcontains 'fabric') { Write-Host "WRONG    $($p.slug): not for $($lock.minecraft.version) Fabric"; $problems++ }
     else { Write-Host "LAYER    $($p.slug) $($v.version_number)  sha512=$($hash.Substring(0,16))" }
   } elseif (-not $want) {

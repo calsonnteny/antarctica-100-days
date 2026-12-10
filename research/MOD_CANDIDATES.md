@@ -24,7 +24,7 @@ These are leads from preliminary research only; none is approved:
 For every lead, update the compatibility matrix with evidence. If a project has no exact 26.3 Fabric build, leave it unverified or reject it; do not substitute a neighboring version.
 ## Phase 1 outcomes (2026-12-10)
 Full evidence is in `research/MOD_COMPATIBILITY.md`. Summary of the original leads:
-- **Hardcore Winter**: selected as the primary system (Stack A). Page lists 26.3 Fabric; 1.4.3+26.3 pinned for Prototype 01; 1.5.x deferred until its file and dependencies are verified. CANDIDATE.
+- **Hardcore Winter**: manifest and POINT select `1.5+26.3-fabric` as the Prototype 01 target. It remains CANDIDATE: the committed audit lists 1.5 but does not record its exact file ID or loader/API floors, and it has not been tested. `1.4.3+26.3-fabric` (I3kgKooh) is the documented fallback; its metadata is recorded in the compatibility matrix.
 - **Coldsnap, Climate Survival, ReTerraForged, AdoraBuild: Structures, Immersive Storms**: not researched in this pass because Stack A makes a second temperature/weather/worldgen system redundant or conflicting. Still UNVERIFIED; research only if Stack A fails.
 - **Alternatives evaluated and excluded**: Homeostatic, Temperate Core, Stormfront, OS Weather, Everlasting Winter, Winter Mode datapacks, Ice Caves Backport, Avali Nexus, Repurposed Structures (reasons in the matrix).
 - **Performance picks**: Lithium (>=0.26.1), FerriteCore, Sodium. All CANDIDATE.
@@ -34,7 +34,7 @@ Full evidence is in `research/MOD_COMPATIBILITY.md`. Summary of the original lea
 
 | Lead | Result |
 |---|---|
-| Hardcore Winter | ✅ exact build `1.5+26.3-fabric`, deps: Fabric API. Primary temperature candidate. |
+| Hardcore Winter | Manifest/POINT target: `1.5+26.3-fabric`; CANDIDATE only. The committed audit does not record the exact file ID or loader/API floors; not tested. Use documented 1.4.3 fallback if 1.5 metadata cannot be confirmed. |
 | Coldsnap | ❌ no 26.3 Fabric version found on Modrinth — rejected. |
 | Climate Survival | ⚠️ has 26.3 Fabric build but overlaps with dedicated temperature mods — deprioritized, revisit as fallback only. |
 | ReTerraForged | ❌ no 26.3 Fabric build — rejected. Terralith is excluded with Hardcore Winter (worldgen conflict). |
