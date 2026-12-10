@@ -1,0 +1,29 @@
+{
+  "project": "Antarctica: 100 Days Survival",
+  "minecraft": {
+    "version": "26.3",
+    "loader": "fabric",
+    "loader_version": "0.19.5",
+    "java_requirement": "VERIFY_FROM_OFFICIAL_RELEASE_REQUIREMENTS"
+  },
+  "multiplayer": {
+    "method": "Essential",
+    "status": "UNVERIFIED_FOR_TARGET_RELEASE"
+  },
+  "mods": [
+    {
+      "name": "Fabric API",
+      "project": "fabric-api",
+      "version": "0.168.0+26.3",
+      "source": "https://modrinth.com/version/MkVuWdxf",
+      "status": "METADATA_MATCH_FOUND_NOT_YET_TESTED",
+      "side": "VERIFY_PER_VERSION_METADATA"
+    }
+  ],
+  "notes": [
+    "This is a starter manifest, not an installable modpack.",
+    "Verify exact dependencies and side requirements before packaging.",
+    "Essential compatibility and in-game multiplayer behavior remain unverified.",
+    "Do not infer the Java runtime requirement from the Fabric Loader version."
+  ]
+}
