@@ -3,20 +3,20 @@
 ## Phase 0 — Repository and requirements
 - [x] Create project repository.
 - [x] Record project brief and working rules.
-- [ ] Confirm exact Minecraft 26.3 release/build and official runtime requirements.
-- [ ] Confirm Essential availability and compatibility for that exact release.
-- [ ] Confirm host and partner hardware/performance constraints.
+- [x] Confirm exact Minecraft 26.3 release/build and official runtime requirements. → 26.3 "Wilderness Bound" released 2026-09-15, minimum Java SE 25, datapack format 121.0 (verified 2026-12-10).
+- [x] Confirm Essential availability and compatibility for that exact release. → Essential 1.5.0 [Fabric 26.3] on CurseForge (file 8894626, 2026-09-16); essential.gg/downloads lists 26.3 Fabric.
+- [ ] Confirm host and partner hardware/performance constraints. *(still needs user input — see POINT.md)*
 
 **Exit gate:** target platform and multiplayer hosting approach are confirmed with sources.
 
 ## Phase 1 — Research
-- [ ] Research temperature/exposure systems.
-- [ ] Research snowstorms, weather, fog, and ambience.
-- [ ] Research terrain/world generation and biome control.
-- [ ] Research structures, exploration, and environmental storytelling.
-- [ ] Research food, water, fuel, and shelter mechanics.
-- [ ] Research performance and quality-of-life mods.
-- [ ] Fill the compatibility matrix with exact versions and dependencies.
+- [x] Research temperature/exposure systems. → Hardcore Winter / EnvironmentZ / Natural Temperature all have exact 26.3 Fabric builds (2026-12-10 audit).
+- [x] Research snowstorms, weather, fog, and ambience. → Immersive Storms 1.8.0+26.3 (client-only, flagged); Snow! Real Magic! 26.3.4+fabric; Snow Under Trees v1.7.1.
+- [x] Research terrain/world generation and biome control. → Terralith 2.6.5+26.3 (needs Lithostitched); ReTerraForged rejected (no 26.3 build).
+- [x] Research structures, exploration, and environmental storytelling. → AdoraBuild: Structures 2.12; Repurposed Structures 7.8.5+26.3-fabric.
+- [x] Research food, water, fuel, and shelter mechanics. → Dehydration 1.5.0+26.3-fabric (needs Cloth Config). Fuel/shelter via Hardcore Winter + vanilla.
+- [x] Research performance and quality-of-life mods. → Sodium mc26.3-0.9.4-fabric; Lithium mc26.3-0.26.6-fabric.
+- [x] Fill the compatibility matrix with exact versions and dependencies. → research/MOD_COMPATIBILITY.md updated; evidence in reports/.
 
 **Exit gate:** every selected mod has evidence for exact game version, Fabric, dependencies, side, and multiplayer suitability.
 
