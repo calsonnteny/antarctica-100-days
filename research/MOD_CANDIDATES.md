@@ -1,6 +1,6 @@
 # Mod Research Queue
 
-This file is a research queue, not an approved mod list. Confirm exact Minecraft 26.3 Fabric availability before recommending installation.
+This is a research queue, not an approved mod list. Confirm exact Minecraft 26.3 Fabric availability before recommending installation.
 
 ## Research categories
 1. Temperature, cold exposure, insulation, clothing, and heat sources.
@@ -22,3 +22,20 @@ These are leads from preliminary research only; none is approved:
 - Immersive Storms — investigate exact version, loader, and multiplayer behavior.
 
 For every lead, update the compatibility matrix with evidence. If a project has no exact 26.3 Fabric build, leave it unverified or reject it; do not substitute a neighboring version.
+
+## Lead resolution log (2026-12-10)
+
+| Lead | Result |
+|---|---|
+| Hardcore Winter | ✅ exact build `1.5+26.3-fabric`, deps: Fabric API. Primary temperature candidate. |
+| Coldsnap | ❌ no 26.3 Fabric version found on Modrinth — rejected. |
+| Climate Survival | ⚠️ has 26.3 Fabric build but overlaps with dedicated temperature mods — deprioritized, revisit as fallback only. |
+| ReTerraForged | ❌ no 26.3 Fabric build — rejected. Use Terralith (2.6.5+26.3, needs Lithostitched) or vanilla+datapack instead. |
+| AdoraBuild: Structures | ✅ `2.12` for 26.3 Fabric, no deps. |
+| Immersive Storms | ✅ `1.8.0+26.3` but **client-only** — multiplayer coherence unproven; verify in Phase 3. |
+
+## Next research queue (Phase 1 remainder / Phase 2 input)
+1. Quest/progression system for the 100-day arc (lightweight, Fabric 26.3, co-op friendly).
+2. Ambient sound/horror seasoning mods (add fog/atmosphere: check "Effective"-style and fog mods for 26.3).
+3. Storage/organization and map/navigation mods suitable for expeditions.
+4. Backup/modpack export tooling (Modrinth pack format / packwiz) for reproducible installs.
