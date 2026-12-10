@@ -1,60 +1,100 @@
 {
   "project": "Antarctica: 100 Days Survival",
+  "pack_version": "0.2.0-prototype",
+  "status": "NOT_TESTED_IN_GAME",
   "minecraft": {
     "version": "26.3",
-    "official_name": "Wilderness Bound",
-    "release_date": "2026-09-15",
     "loader": "fabric",
     "loader_version": "0.19.5",
-    "java_requirement": "Java SE 25 (bundled by launcher; manual/server installs need own Java 25)",
-    "datapack_format": "121.0"
+    "java": 25
   },
-  "platform_decisions": {
-    "stay_on_26.3_reason": "26.4 released 2026-12-08, two days before this audit; pack is researched and designed around 26.3 with mature mod coverage. Re-evaluate only if a key mod skips 26.3.",
-    "multiplayer": {
-      "method": "Essential",
-      "version": "1.5.0 [Fabric 26.3]",
-      "evidence": "https://www.curseforge.com/minecraft/mc-mods/essential-mod/files/8894626",
-      "status": "VERIFIED_METADATA_NOT_YET_TESTED_INGAME"
+  "multiplayer": {
+    "method": "Essential world hosting",
+    "players": 2,
+    "status": "NOT_TESTED"
+  },
+  "mods": [
+    {
+      "name": "Fabric API",
+      "project": "fabric-api",
+      "version": "0.168.0+26.3",
+      "version_id": "MkVuWdxf",
+      "install_on": [
+        "host",
+        "guest"
+      ],
+      "role": "library",
+      "source": "https://modrinth.com/version/MkVuWdxf"
+    },
+    {
+      "name": "Hardcore Winter",
+      "project": "hardcore-winter",
+      "version": "1.5+26.3-fabric",
+      "version_id": null,
+      "install_on": [
+        "host",
+        "guest"
+      ],
+      "role": "survival, temperature, weather, worldgen",
+      "requires": [
+        "fabric-api"
+      ],
+      "source": "reports/modrinth-audit.md",
+      "fallback": "1.4.3+26.3-fabric (I3kgKooh)"
+    },
+    {
+      "name": "Essential",
+      "project": "essential",
+      "version": "1.5.2",
+      "version_id": null,
+      "install_on": [
+        "host",
+        "guest"
+      ],
+      "role": "world hosting (client-side)",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/essential-mod",
+      "download_page": "https://modrinth.com/mod/essential"
     }
-  },
-  "mods": {
-    "required": [
-      { "name": "Fabric API", "slug": "fabric-api", "version": "0.169.0+26.3", "side": "both" },
-      { "name": "Hardcore Winter", "slug": "hardcore-winter", "version": "1.5+26.3-fabric", "side": "both", "role": "PRIMARY TEMPERATURE SYSTEM (recommended; final pick pending Phase 2 test)" },
-      { "name": "Dehydration", "slug": "dehydration", "version": "1.5.0+26.3-fabric", "side": "both", "deps": ["cloth-config"] }
-    ],
-    "candidates_pending_decision": [
-      { "name": "Terralith", "slug": "terralith", "version": "2.6.5+26.3", "side": "server", "deps": ["lithostitched"], "warning": "worldgen — decide BEFORE final world creation" },
-      { "name": "Snow! Real Magic!", "slug": "snow-real-magic", "version": "26.3.4+fabric", "side": "both", "deps": ["kiwi"] },
-      { "name": "Snow Under Trees", "slug": "snow-under-trees", "version": "v1.7.1", "side": "server", "deps": ["forge-config-api-port"] },
-      { "name": "Immersive Storms", "slug": "immersive-storms", "version": "1.8.0+26.3", "side": "client", "deps": ["yacl"], "warning": "client-only — verify multiplayer coherence" },
-      { "name": "AdoraBuild: Structures", "slug": "adorabuild-structures", "version": "2.12", "side": "both" },
-      { "name": "Repurposed Structures", "slug": "repurposed-structures-fabric", "version": "7.8.5+26.3-fabric", "side": "server", "deps": ["midnightlib"] }
-    ],
-    "client_performance": [
-      { "name": "Sodium", "slug": "sodium", "version": "mc26.3-0.9.4-fabric", "side": "client" },
-      { "name": "Lithium", "slug": "lithium", "version": "mc26.3-0.26.6-fabric", "side": "both" }
-    ],
-    "library_dependencies": [
-      { "name": "Cloth Config API", "slug": "cloth-config", "for": ["dehydration", "environmentz(alt)"] },
-      { "name": "Kiwi", "slug": "kiwi", "for": ["snow-real-magic"] },
-      { "name": "Forge Config API Port", "slug": "forge-config-api-port", "for": ["snow-under-trees"] },
-      { "name": "YACL", "slug": "yacl", "for": ["immersive-storms"] },
-      { "name": "Lithostitched", "slug": "lithostitched", "for": ["terralith"] },
-      { "name": "MidnightLib", "slug": "midnightlib", "for": ["repurposed-structures-fabric"] }
-    ],
-    "rejected": [
-      { "name": "ReTerraForged", "reason": "no 26.3 Fabric build" },
-      { "name": "Better Snow Coverage", "reason": "latest build targets 26.2, not exact 26.3" },
-      { "name": "Coldsnap", "reason": "no 26.3 Fabric version" },
-      { "name": "Natural Temperature / EnvironmentZ", "reason": "mutually exclusive with chosen primary temperature system; EnvironmentZ kept as fallback if Hardcore Winter fails", "conditional": true }
-    ]
-  },
-  "notes": [
-    "All version metadata audited 2026-12-10 via Modrinth API v2 (tools/modrinth_audit.py); see reports/modrinth-audit.md.",
-    "Nothing here is in-game tested yet — Phase 3 prototype is the next gate.",
-    "Do not add world-generation mods (Terralith) after creating the final world.",
-    "Essential requires both players to run identical mod/config sets."
+  ],
+  "excluded_for_baseline": [
+    "Homeostatic, Temperate Core, Stormfront, OS Weather, Everlasting Winter (overlap with Hardcore Winter)",
+    "Kinda Winter Mode / Winter Mode datapacks, Ice Caves Backport, Avali Nexus + TerraBlender (worldgen conflict)",
+    "Repurposed Structures (structure placement conflict risk)",
+    "C2ME (alpha), Iris/shaders (untested against Hardcore Winter), ModernFix (no 26.x build)",
+    "Terralith, AdoraBuild: Structures, Repurposed Structures (worldgen/structure conflict risk)",
+    "Snow! Real Magic!, Snow Under Trees, Immersive Storms (overlap with Hardcore Winter snow and storms)"
+  ],
+  "revision": "phase2-2026-12-10",
+  "stack": "A (Hardcore Winter primary)",
+  "layers_after_baseline": [
+    {
+      "name": "Lithium",
+      "version_to_pin": "mc26.3-0.26.6-fabric",
+      "side": "host benefits most; safe on both",
+      "status": "CANDIDATE",
+      "project": "lithium"
+    },
+    {
+      "name": "FerriteCore",
+      "version_to_pin": "9.0.0 (third-party source only)",
+      "side": "both",
+      "status": "CANDIDATE",
+      "project": "ferrite-core"
+    },
+    {
+      "name": "Sodium",
+      "version_to_pin": "mc26.3-0.9.4-fabric",
+      "source": "reports/modrinth-audit.md",
+      "side": "client",
+      "status": "CANDIDATE",
+      "project": "sodium"
+    }
+  ],
+  "optional_after_baseline_passes": [
+    "ImmediatelyFast 1.17.1+26.3",
+    "Sodium Extra mc26.3-0.9.4"
+  ],
+  "deferred": [
+    "Dehydration 1.5.0 (+Cloth Config): decide after the baseline passes; interaction with Hardcore Winter unknown"
   ]
 }

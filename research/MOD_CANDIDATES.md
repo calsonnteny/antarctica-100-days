@@ -1,6 +1,6 @@
 # Mod Research Queue
 
-This is a research queue, not an approved mod list. Confirm exact Minecraft 26.3 Fabric availability before recommending installation.
+This file is a research queue, not an approved mod list. Confirm exact Minecraft 26.3 Fabric availability before recommending installation.
 
 ## Research categories
 1. Temperature, cold exposure, insulation, clothing, and heat sources.
@@ -14,14 +14,21 @@ This is a research queue, not an approved mod list. Confirm exact Minecraft 26.3
 
 ## Initial leads to verify
 These are leads from preliminary research only; none is approved:
-- Hardcore Winter — investigate its current project page, loader, exact game versions, and mechanics.
-- Coldsnap — investigate datapack/mod format, exact game version, and overlap with other temperature systems.
-- Climate Survival — investigate exact version and whether it is a datapack or mod for the target release.
-- ReTerraForged — investigate current maintenance, Fabric support, exact game version, and world-creation workflow.
-- AdoraBuild: Structures — investigate exact version, dependencies, and worldgen compatibility.
-- Immersive Storms — investigate exact version, loader, and multiplayer behavior.
+- Hardcore Winter: investigate its current project page, loader, exact game versions, and mechanics.
+- Coldsnap: investigate datapack/mod format, exact game version, and overlap with other temperature systems.
+- Climate Survival: investigate exact version and whether it is a datapack or mod for the target release.
+- ReTerraForged: investigate current maintenance, Fabric support, exact game version, and world-creation workflow.
+- AdoraBuild: Structures: investigate exact version, dependencies, and worldgen compatibility.
+- Immersive Storms: investigate exact version, loader, and multiplayer behavior.
 
 For every lead, update the compatibility matrix with evidence. If a project has no exact 26.3 Fabric build, leave it unverified or reject it; do not substitute a neighboring version.
+## Phase 1 outcomes (2026-12-10)
+Full evidence is in `research/MOD_COMPATIBILITY.md`. Summary of the original leads:
+- **Hardcore Winter**: selected as the primary system (Stack A). Page lists 26.3 Fabric; 1.4.3+26.3 pinned for Prototype 01; 1.5.x deferred until its file and dependencies are verified. CANDIDATE.
+- **Coldsnap, Climate Survival, ReTerraForged, AdoraBuild: Structures, Immersive Storms**: not researched in this pass because Stack A makes a second temperature/weather/worldgen system redundant or conflicting. Still UNVERIFIED; research only if Stack A fails.
+- **Alternatives evaluated and excluded**: Homeostatic, Temperate Core, Stormfront, OS Weather, Everlasting Winter, Winter Mode datapacks, Ice Caves Backport, Avali Nexus, Repurposed Structures (reasons in the matrix).
+- **Performance picks**: Lithium (>=0.26.1), FerriteCore, Sodium. All CANDIDATE.
+- **Structures**: no suitable research-station mod/datapack found; plan is a hand-placed landmark via vanilla `/place template`.
 
 ## Lead resolution log (2026-12-10)
 
@@ -30,7 +37,7 @@ For every lead, update the compatibility matrix with evidence. If a project has 
 | Hardcore Winter | ✅ exact build `1.5+26.3-fabric`, deps: Fabric API. Primary temperature candidate. |
 | Coldsnap | ❌ no 26.3 Fabric version found on Modrinth — rejected. |
 | Climate Survival | ⚠️ has 26.3 Fabric build but overlaps with dedicated temperature mods — deprioritized, revisit as fallback only. |
-| ReTerraForged | ❌ no 26.3 Fabric build — rejected. Use Terralith (2.6.5+26.3, needs Lithostitched) or vanilla+datapack instead. |
+| ReTerraForged | ❌ no 26.3 Fabric build — rejected. Terralith is excluded with Hardcore Winter (worldgen conflict). |
 | AdoraBuild: Structures | ✅ `2.12` for 26.3 Fabric, no deps. |
 | Immersive Storms | ✅ `1.8.0+26.3` but **client-only** — multiplayer coherence unproven; verify in Phase 3. |
 
