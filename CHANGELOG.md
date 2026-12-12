@@ -2,6 +2,14 @@
 
 All notable project changes are recorded here.
 
+## 2026-12-10 — Prototype world artifact generated (server-side only)
+
+- Save: `ANT-PROTO-01`; seed `1521419492255597623`.
+- Generated with Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.168.0+26.3, and Hardcore Winter 1.5+26.3-fabric.
+- World metadata checked after save: DataVersion 5023, Survival, Normal, cheats disabled (`allowCommands=false`); spawn camp and 21×21 shared base plot present.
+- Under the Hardcore Winter generator, `/locate structure minecraft:village_snowy` returned X=608, Z=-752, 942 blocks from spawn.
+- This is a disposable prototype, not the final world. No Minecraft client launch, Essential host/invite, or guest join test has been performed. See `docs/WORLD_ANT-PROTO-01.md` and `docs/INSTALL_CURSEFORGE_ANT-PROTO-01.md`.
+
 ## 2026-12-10: Merge with Kimi audit
 - Baseline Hardcore Winter raised to 1.5+26.3-fabric (per Kimi Modrinth audit); 1.4.3 kept as fallback.
 - Layer versions: Sodium 0.9.4, Lithium 0.26.6.

@@ -1,6 +1,6 @@
 # Checklist prototipe (dunia ANT-PROTO-01, bukan dunia final)
 
-Isi PASS / FAIL / catatan. Semua baris saat ini **belum dijalankan**. Melengkapi `MULTIPLAYER_TEST_PLAN.md`.
+Isi PASS / FAIL / catatan. Semua tes client/Essential dua pemain saat ini **belum dijalankan**. Save prototipe sudah dibuat dan diverifikasi server-side; itu tidak mengubah status checklist multiplayer.
 
 ## Host
 | # | Tes | Hasil |

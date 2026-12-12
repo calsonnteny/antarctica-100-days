@@ -1,6 +1,6 @@
 # Instalasi Windows (pemula)
 
-Host dan pemain kedua mengikuti langkah 1–5 yang sama. Status: **panduan ini belum diuji di PC**; nama tombol bisa sedikit berbeda.
+Host dan pemain kedua mengikuti langkah 1–5 yang sama. Status: **panduan launcher ini belum diuji di PC**; untuk impor save ke CurseForge, ikuti `docs/INSTALL_CURSEFORGE_ANT-PROTO-01.md`.
 
 ## Yang dibutuhkan
 - Minecraft **Java Edition** asli, satu akun per pemain.
@@ -43,11 +43,11 @@ Klik Play sampai title screen muncul, lalu cek menu Essential tampil. Kalau cras
 ## 5. Tambah teman
 Di menu Social milik Essential, tambahkan username pemain lain dan terima undangannya.
 
-## 6. Host: dunia UJI
-1. Singleplayer → Create New World: nama `ANT-PROTO-01`, Survival, difficulty Normal, world type Default.
-2. Mod harus sudah terpasang **sebelum** dunia dibuat, karena Hardcore Winter mengubah pembuatan overworld.
-3. Masuk dunia, lalu pakai tombol Host/Invite dari Essential dan undang teman.
-4. Teman menerima undangan dari notifikasi atau menu Social.
+## 6. Host: ANT-PROTO-01
+1. Ikuti `docs/INSTALL_CURSEFORGE_ANT-PROTO-01.md` untuk membuat profil terpisah dan menyalin `ANT-PROTO-01.zip` ke folder `saves`.
+2. Pastikan versi mod sudah terpasang sebelum membuka world karena Hardcore Winter mengubah worldgen.
+3. Singleplayer → pilih `ANT-PROTO-01`; periksa Survival dan difficulty Normal.
+4. Host lewat Essential lalu undang pemain kedua. Guest menerima undangan dari notifikasi atau menu Social.
 
 PC host harus tetap menyala dan game terbuka; dunia tersimpan di PC host.
 

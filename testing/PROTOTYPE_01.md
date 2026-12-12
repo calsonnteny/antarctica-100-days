@@ -1,6 +1,6 @@
 # Prototype 01: Two-player Essential smoke test (NOT the final world)
 
-Status: **prepared, do not run until the owner approves.** Disposable world name: `ANT-PROTO-01`. The final world must not be created until this document ends in PASS or PASS WITH ISSUES and the decisions in `research/BALANCE_AND_RISK.md` are made.
+**Status:** server-side world artifact generated with owner approval. `ANT-PROTO-01` remains a disposable prototype; Minecraft client launch, Essential hosting, and two-player smoke tests are still pending. See `docs/WORLD_ANT-PROTO-01.md`. Seed: `1521419492255597623`.
 
 Extends `testing/MULTIPLAYER_TEST_PLAN.md` with the Stack A layers.
 
@@ -22,9 +22,9 @@ Extends `testing/MULTIPLAYER_TEST_PLAN.md` with the Stack A layers.
 Excluded from every layer: other weather, temperature or worldgen mods, shaders, claim mods, structure mods.
 
 ## First-launch tasks (L1)
-- [ ] Record the Hardcore Winter config: copy every key and default into `research/HARDCORE_WINTER_CONFIG.md`.
-- [ ] Record the exact Hardcore Winter file name/version ID, Fabric API version and Fabric Loader version used. Confirm the 1.5 file metadata and requirements before selecting it; otherwise use the documented 1.4.3 fallback. Record results only after the run.
-- [ ] Confirm `latest.log` has no `ERROR` lines from Hardcore Winter or Essential.
+- [x] Record the generated Hardcore Winter server defaults in `research/HARDCORE_WINTER_CONFIG.md`; client config generation remains pending.
+- [x] Record exact release metadata and test versions: Hardcore Winter `1.5+26.3-fabric` (Modrinth version `H5ykTBys`, file `X4L5bqVI`), Fabric API `0.168.0+26.3`, Loader `0.19.5`, Java 25. The exact modded server started and generated the save.
+- [ ] Confirm the client `latest.log` has no `ERROR` lines from Hardcore Winter or Essential; Essential/client have not been launched yet.
 
 ## Scenarios (record for both players)
 1. **Join/host:** guest joins; both see the same weather and fog; inventory and cold HUD work for both.

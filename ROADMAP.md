@@ -29,14 +29,15 @@
 
 **Exit gate:** a small, internally consistent candidate pack is approved.
 
-## Phase 3: Prototype (prepared, NOT yet run)
-- [ ] Create a clean test instance (`ANT-PROTO-01`, see `testing/PROTOTYPE_01.md`).
-- [ ] Add Fabric Loader and required API/dependencies.
-- [ ] Add Essential.
+## Phase 3: Prototype (world save generated; client/multiplayer tests pending)
+- [x] Generate disposable `ANT-PROTO-01` server-side save; verify Survival, Normal, commands disabled, and exact 26.3 DataVersion.
+- [ ] Create/use a clean CurseForge client instance (`ANT-PROTO-01`, see `testing/PROTOTYPE_01.md`).
+- [ ] Add Fabric Loader and required API/dependencies on both clients.
+- [ ] Add Essential on both clients and verify exact file version.
 - [ ] Add mods in small batches (layers L0-L3).
-- [ ] Launch, create test world, inspect logs, and test key mechanics.
+- [ ] Launch client, inspect logs, and test key mechanics.
 - [ ] Test two-player join and host behavior.
-- [ ] Record the Hardcore Winter config keys in `research/HARDCORE_WINTER_CONFIG.md`.
+- [x] Record the server-generated Hardcore Winter default config in `research/HARDCORE_WINTER_CONFIG.md`; compare client-generated config when launched.
 
 **Exit gate:** stable two-player prototype with no unresolved critical errors, and the go/no-go criteria in `research/BALANCE_AND_RISK.md` met.
 

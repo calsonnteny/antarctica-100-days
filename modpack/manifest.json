@@ -1,7 +1,7 @@
 {
   "project": "Antarctica: 100 Days Survival",
   "pack_version": "0.2.0-prototype",
-  "status": "NOT_TESTED_IN_GAME",
+  "status": "PROTOTYPE_SERVER_WORLD_GENERATED; CLIENT_AND_MULTIPLAYER_NOT_TESTED",
   "minecraft": {
     "version": "26.3",
     "loader": "fabric",
@@ -12,6 +12,21 @@
     "method": "Essential world hosting",
     "players": 2,
     "status": "NOT_TESTED"
+  },
+  "prototype_world": {
+    "name": "ANT-PROTO-01",
+    "seed": "1521419492255597623",
+    "generated_with": "Minecraft 26.3 / Fabric Loader 0.19.5 / Fabric API 0.168.0+26.3 / Hardcore Winter 1.5+26.3-fabric",
+    "game_mode": "survival",
+    "difficulty": "normal",
+    "cheats_enabled": false,
+    "data_version": 5023,
+    "status": "SERVER_SAVE_CREATED; CLIENT_AND_ESSENTIAL_MULTIPLAYER_NOT_TESTED",
+    "nearest_hardcore_winter_snowy_village": {
+      "x": 608,
+      "z": -752,
+      "distance_blocks": 942
+    }
   },
   "mods": [
     {
@@ -30,25 +45,29 @@
       "name": "Hardcore Winter",
       "project": "hardcore-winter",
       "version": "1.5+26.3-fabric",
-      "version_id": null,
+      "version_id": "H5ykTBys",
+      "file_id": "X4L5bqVI",
+      "file_sha1": "65c1829de5c04a8018d211e7e2b6dcfeb0bfaa96",
       "install_on": [
         "host",
         "guest"
       ],
       "role": "survival, temperature, weather, worldgen",
-      "status": "CANDIDATE",
-      "verification_note": "The exact 1.5 file metadata and loader/API version floors are not recorded in the audit; not tested in game.",
+      "status": "VERIFIED",
+      "verification_note": "Exact Modrinth release metadata verified (26.3/Fabric; required Fabric API). The file metadata requires Fabric Loader >=0.19.5 and Java >=25. Loaded by the prototype server with Loader 0.19.5 + Fabric API 0.168.0+26.3; client and Essential co-op remain untested.",
       "requires": [
         "fabric-api"
       ],
-      "source": "reports/modrinth-audit.md",
+      "source": "https://modrinth.com/version/H5ykTBys",
       "fallback": "1.4.3+26.3-fabric (I3kgKooh)"
     },
     {
       "name": "Essential",
-      "project": "essential",
-      "version": "1.5.2",
-      "version_id": null,
+            "project": "essential",
+            "version": "1.5.2.1",
+            "version_id": "hVhDGbCl",
+            "file_name": "Essential_1-5-2-1_fabric_26-3.jar",
+            "file_sha1": "73cad8a785aa58e43522da460daa6727faf767f1",
       "install_on": [
         "host",
         "guest"
